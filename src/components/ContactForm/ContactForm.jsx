@@ -1,8 +1,8 @@
 import { Button } from '../Button/Button';
 import css from './ContactForm.module.css';
-// 1. Імпортуємо хук
+
 import { useDispatch } from "react-redux";
-// 2. Імпортуємо фабрику екшену
+
 
 import { addContacts } from "../../redux/contactsSlice";
 
